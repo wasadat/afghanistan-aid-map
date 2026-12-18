@@ -1,0 +1,5 @@
+GODAD_adm1.csv
+GODAD_projectlevel.csv
+gadm41_*
+*.zip
+__pycache__/
